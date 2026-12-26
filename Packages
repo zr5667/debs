@@ -1,0 +1,139 @@
+Package: com.battinfo.tweak
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: BattInfo <battinfo@localhost>
+Depends: mobilesubstrate, firmware (>= 12.0), firmware (<< 13.0)
+Filename: BattInfo.deb
+Size: 8786
+MD5sum: 0fe1ed2c7c4234a2fb8d755e2d8061d2
+SHA1: 873d77c3cfc9c66c82cb043b1a6b731d45e51303
+SHA256: 73c5cb21aef3be29511b562283e6a6f164e34a174622d916aa2649cc3b23b7a0
+Section: Tweaks
+Priority: optional
+Description: Charging speed and battery temperature in Settings > Battery.
+ For iOS 12 (built against 12.5.8 on iPhone 6).
+Author: BattInfo <battinfo@localhost>
+Name: BattInfo
+
+Package: com.carrotpop.www.smth.ios
+Version: 1.8.100-5
+Architecture: iphoneos-arm
+Maintainer: Unofficial port
+Installed-Size: 7438
+Depends: firmware (>= 11.0)
+Filename: SMTH_1.8.100-5_rootful_iphoneos-arm.deb
+Size: 4612946
+MD5sum: ad8ebf5e7b43979b52a7056585ceb8e7
+SHA1: 200d727949b179890e7446905029f9cef7350c66
+SHA256: d387fd2c155ebfe0f05f6bbb6fb90163a3cbcedd0a4d74d1c6f93bf65c1efe31
+Section: Games
+Priority: optional
+Description: Unofficial iPhone rebuild of the S.M.T.H. Android app
+ Uses the original game files with the Solar2D 2025.3722 iOS engine.
+ Adds an M / FT / CM height switch, a leaderboard button and a My Score screen.
+Author: Carrot Pop
+Name: S.M.T.H.
+
+Package: com.carrotpop.www.smth.ios
+Version: 1.8.100-5
+Architecture: iphoneos-arm64
+Maintainer: Unofficial port
+Installed-Size: 7438
+Depends: firmware (>= 15.0)
+Filename: SMTH_1.8.100-5_rootless_iphoneos-arm64.deb
+Size: 4613260
+MD5sum: 6255d28b7e776375dbe557d9e9679670
+SHA1: 306ed9871516e93db5ef225f1ef1a18bf390484e
+SHA256: 041573d60e55f7401d91616298cd2e991c835419cbdc286f38bfc71f0210bc5e
+Section: Games
+Priority: optional
+Description: Unofficial iPhone rebuild of the S.M.T.H. Android app
+ Uses the original game files with the Solar2D 2025.3722 iOS engine.
+ Adds an M / FT / CM height switch, a leaderboard button and a My Score screen.
+Author: Carrot Pop
+Name: S.M.T.H.
+
+Package: com.fzdev.fakeeas
+Version: 1.9
+Architecture: iphoneos-arm
+Maintainer: fzdev
+Installed-Size: 640
+Depends: mobilesubstrate
+Filename: com.fzdev.fakeeas_1.9_iphoneos-arm.deb
+Size: 176584
+MD5sum: e2d189339eb820cc897ff6dd30d19c9a
+SHA1: c84fa6d380f281143efa287f5933506f192e765d
+SHA256: 8fcf71ff701fc94c602654e606333b998affef3bf952cbcc03ed804dcb5393ab
+Section: Tweaks
+Description: A prank tweak to trigger fake EAS messages.
+Name: Fake EAS Prank
+
+Package: com.fzdev.realeas
+Version: 1.4
+Architecture: iphoneos-arm
+Maintainer: fzdev
+Installed-Size: 556
+Depends: mobilesubstrate
+Conflicts: com.fzdev.fakeeas
+Replaces: com.fzdev.fakeeas
+Filename: com.fzdev.realeas_1.4_iphoneos-arm.deb
+Size: 140564
+MD5sum: b72045e7f8abb20d97dcc65efe332754
+SHA1: 8dc1b2db2b08610212fb59f66dc90389f11f8205
+SHA256: d168c354f92950e0365f4f3d1c0b06b580f2a90dda7b29e5d441489c9b7d904a
+Section: Tweaks
+Description: Shows real AMBER Alerts and severe weather warnings for your state.
+Name: Real EAS
+
+Package: com.satcount.app
+Version: 1.3.0
+Architecture: iphoneos-arm
+Maintainer: SatCount <satcount@localhost>
+Depends: mobilesubstrate, firmware (>= 12.0), firmware (<< 13.0)
+Filename: SatCount.deb
+Size: 68272
+MD5sum: b3f9bf6e82d599161a235d79d0da1538
+SHA1: 0a6d5dc9fdab9f398e630f00bff471c8231b19ec
+SHA256: 8946dbfa60ac8a068b02d23e3afb2dbb107f6f23b8eadc07a900b913e960077d
+Section: Utilities
+Priority: optional
+Description: Shows how many GPS satellites your iPhone detects.
+ For iOS 12 (built against 12.5.8). Adds a SatCount app to the Home Screen.
+Author: SatCount <satcount@localhost>
+Name: SatCount
+
+Package: com.sendmetohell.parody
+Version: 1.12.0-1
+Architecture: iphoneos-arm
+Maintainer: Send Me To Hell
+Installed-Size: 4082
+Depends: firmware (>= 11.0)
+Filename: SendMeToHell_1.12.0-1_rootful_iphoneos-arm.deb
+Size: 2113512
+MD5sum: e7470a74b198c44279fcbd639633d0f4
+SHA1: 56a541d1b631e834d5cd1283565ab26179b39798
+SHA256: 9edd819ceb7385b760afb836eeab388153b056b30429ebad8a9af5ba423545e8
+Section: Games
+Priority: optional
+Description: Drop your phone and see how far it falls
+ An unofficial parody of S.M.T.H. (Send Me To Heaven).
+ Not made by or connected to Carrot Pop.
+Name: Send Me To Hell
+
+Package: com.sosbars.tweak
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: SOSBars <sosbars@localhost>
+Depends: mobilesubstrate, firmware (>= 12.0), firmware (<< 13.0)
+Filename: SOSBars.deb
+Size: 10242
+MD5sum: 7baeacd0fd462f321fba23177d1aa5d8
+SHA1: c562e584e71b7645bca6ba37e2d8928912d33e39
+SHA256: 446374a5cfef6df776f033e16b7fec44c998dd24f06d54b1385ac3a7a5486f6d
+Section: Tweaks
+Priority: optional
+Description: Emergency signal bars in the status bar when there is no SIM.
+ Read-only. For iOS 12 (built against 12.5.8 on iPhone 6).
+Author: SOSBars <sosbars@localhost>
+Name: SOSBars
+
