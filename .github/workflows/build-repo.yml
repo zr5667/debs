@@ -1,0 +1,75 @@
+name: Build repo
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Get the repo files
+        uses: actions/checkout@v7
+
+      - name: Install packaging tools
+        run: sudo apt-get update && sudo apt-get install -y dpkg-dev
+
+      - name: Build the index
+        run: |
+          set -euo pipefail
+          mkdir _site
+          find . -mindepth 1 -maxdepth 1 ! -name '.*' ! -name _site -exec cp -r {} _site/ \;
+          cd _site
+          rm -f Packages* Release*
+
+          dpkg-scanpackages --multiversion . /dev/null > Packages.tmp
+          sed 's#^Filename: \./#Filename: #' Packages.tmp > Packages
+          rm Packages.tmp
+          test -s Packages
+          gzip -9nk Packages
+          bzip2 -9k Packages
+
+          {
+            echo "Origin: zr5667 Repo"
+            echo "Label: zr5667 Repo"
+            echo "Suite: stable"
+            echo "Version: 1.0"
+            echo "Codename: ios"
+            echo "Architectures: iphoneos-arm iphoneos-arm64"
+            echo "Components: main"
+            echo "Description: Tweaks and apps by zr5667"
+            echo "Date: $(LC_ALL=C date -u '+%a, %d %b %Y %H:%M:%S UTC')"
+            echo "MD5Sum:"
+            for f in Packages Packages.gz Packages.bz2; do
+              echo " $(md5sum "$f" | cut -d' ' -f1) $(stat -c %s "$f") $f"
+            done
+            echo "SHA256:"
+            for f in Packages Packages.gz Packages.bz2; do
+              echo " $(sha256sum "$f" | cut -d' ' -f1) $(stat -c %s "$f") $f"
+            done
+          } > Release
+
+          echo "Packages in this repo:"
+          grep -E '^(Package|Version|Architecture):' Packages
+
+      - name: Package the site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Publish to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v5
