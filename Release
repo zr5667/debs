@@ -1,0 +1,17 @@
+Origin: zr5667 Repo
+Label: zr5667 Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Tweaks and apps by zr5667
+Date: Sat, 26 Dec 2026 19:52:34 UTC
+MD5Sum:
+ de805ac385d33dbbf6cd72dab4f4a641 3341 Packages
+ 2a4e60cf2923bb428025f0e3cca7a4a8 1443 Packages.gz
+ f2dd2048759c85230c5451dbed517c34 1544 Packages.bz2
+SHA256:
+ e8a93e4104f8bb6937ba1c26d9f1a27e487a4da1ae641ffe25519bfa29aa55a5 3341 Packages
+ 4e188b8e9669f08f306c61eb616cf1adca783d5c4c914b7e4d34855b4f7e70b9 1443 Packages.gz
+ 19dc841bc4657b8d889cdb315755650fae89fc585484bed0ae55e2f952c9ebf1 1544 Packages.bz2
