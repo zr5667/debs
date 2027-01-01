@@ -1,0 +1,40 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Finds numbers in a game's memory, such as coins, lives or speed, and lets you change or lock them. It only works in App Store games and apps."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. In a game, hold three fingers still on the screen for about a second.\n2. Pick a number type: **Whole** for things like coins, or **Decimal** for things like speed.\n3. Start a search:\n   - **Exact Value** for a number you can see.\n   - **Unknown Value** for a hidden one.\n4. Tap **Done**, make the value change in the game, then open MemEdit again. Type the new number, or choose **It Went Up**, **It Went Down**, **It Changed** or **It Stayed the Same**.\n5. Repeat until only a few are left, then tap one to change it. **Lock** stops the game from changing it back. **Max** sets it to 2147483647."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **Only use it in offline games.** Online games can ban you, and values kept on their servers won't really change.\n- Changing the wrong value, or setting a huge one, can crash the game. Changes to memory are gone when you close the game, unless the game saved them.\n- If nothing matches, tap **New Search** and try another number type.\n- Turn it off in **Settings > MemEdit**."
+    }
+   ]
+  }
+ ]
+}

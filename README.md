@@ -18,6 +18,7 @@ Tweaks, apps and games for jailbroken iPhones. Most are made for **iOS 12** and 
 | [SOSBars](#sosbars) | Signal bars with no SIM | iOS 12 |
 | [BootGIF](#bootgif) | Custom boot GIF, logo and sounds | iOS 12 |
 | [DashBridge](#dashbridge) | Opens iPhone apps on CarPlay | iOS 12 |
+| [MemEdit](#memedit) | Changes numbers in offline games | iOS 12 |
 | [AppStore++](#appstore) | Installs older versions of apps | iOS 11 and later |
 | [Real EAS](#real-eas) | Real AMBER Alerts and weather warnings | No iOS limit listed |
 | [Fake EAS Prank](#fake-eas-prank) | Made-up emergency alerts | No iOS limit listed |
@@ -101,6 +102,25 @@ Plays your own GIF in place of the Apple logo when the system restarts while jai
 4. Tap **Respring**, then connect to CarPlay and open the app there.
 
 **Never watch video or use these apps while driving.** The keyboard is off while you drive.
+
+### MemEdit
+
+Finds numbers in a game's memory, such as coins, lives or speed, and lets you change or lock them. It only works in App Store games and apps.
+
+**How to use**
+1. In a game, hold three fingers still on the screen for about a second.
+2. Pick a number type: **Whole** for things like coins, or **Decimal** for things like speed.
+3. Start a search:
+   - **Exact Value** for a number you can see.
+   - **Unknown Value** for a hidden one.
+4. Tap **Done**, make the value change in the game, then open MemEdit again. Type the new number, or choose **It Went Up**, **It Went Down**, **It Changed** or **It Stayed the Same**.
+5. Repeat until only a few are left, then tap one to change it. **Lock** stops the game from changing it back. **Max** sets it to 2147483647.
+
+**Good to know**
+- **Only use it in offline games.** Online games can ban you, and values kept on their servers won't really change.
+- Changing the wrong value, or setting a huge one, can crash the game. Changes to memory are gone when you close the game, unless the game saved them.
+- If nothing matches, tap **New Search** and try another number type.
+- Turn it off in **Settings > MemEdit**.
 
 ### AppStore++
 
