@@ -1,0 +1,40 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Adds a **Reboot Userspace** button under the power off slider. It restarts iOS without a full reboot, which can fix glitches and reload tweaks."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Install it and respring.\n2. Hold the power button until the power off slider appears.\n3. Tap **Reboot Userspace**. It starts right away without asking, so save your work first."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **Your jailbreak must support userspace reboot**, such as Chimera 1.6.2 or later. On others the phone may fully reboot, and you would have to jailbreak again.\n- If the button says **Failed** with a number, the restart didn't start. 79 means `launchctl` isn't installed.\n- There are no settings. To remove the button, uninstall the tweak."
+    }
+   ]
+  }
+ ]
+}
