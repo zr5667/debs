@@ -1,0 +1,40 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "*Experimental.* Sends the phone's DNS lookups through AdGuard's public DNS, which refuses to look up known ad servers. Works on Wi-Fi and cellular."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Install it. It starts by itself and runs in the background.\n2. To control it, open a terminal app, type `su` to become root, then use:\n   - `adblockdns status` to see whether it's working\n   - `adblockdns off` to turn it off\n   - `adblockdns on` to turn it back on"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- AdGuard handles your DNS lookups while it's on.\n- It steps aside when you use a VPN, when a Wi-Fi network has its own manual DNS setting, and on networks or carriers that need their own DNS.\n- If AdGuard doesn't answer, it goes back to the network's normal DNS."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Shows real AMBER Alerts and severe weather warnings for your US state. Data comes from the National Weather Service and the National Center for Missing & Exploited Children."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Open **Real EAS** and allow notifications.\n2. Type your state's two letters, like `FL`. Add a county if you only want its weather warnings, or leave it empty for the whole state.\n3. Turn on **AMBER Alerts**, **Severe Weather** or both.\n4. Choose a sound and how often to check (30 seconds, 1 minute or 2 minutes).\n5. Tap **Test in 5 Seconds** to see what an alert looks like."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **Don't rely on this app alone in an emergency.** It needs internet, so alerts can be late or missed.\n- Checking more often uses more battery.\n- The county setting doesn't filter AMBER Alerts, or warnings that aren't issued by county, such as hurricanes."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Note",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Real EAS and Fake EAS can't be installed together. Installing Real EAS replaces Fake EAS."
+    }
+   ]
+  }
+ ]
+}

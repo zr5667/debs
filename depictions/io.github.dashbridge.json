@@ -1,0 +1,28 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "*Experimental.* Opens apps you choose on the CarPlay screen, and can show iPhone notifications there."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Go to **Settings > DashBridge** and turn on **Enabled**.\n2. Under **Show on CarPlay**, turn on the apps you want.\n3. Turn on **Notifications on CarPlay** if you want notifications in the car.\n4. Tap **Respring**, then connect to CarPlay and open the app there.\n\n**Never watch video or use these apps while driving.** The keyboard is off while you drive."
+    }
+   ]
+  }
+ ]
+}

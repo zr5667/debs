@@ -1,0 +1,40 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "An unofficial iPhone rebuild of the Android game S.M.T.H. by Carrot Pop. It measures how high you throw your phone."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Enter a nickname, then throw the phone straight up and catch it.\n2. Switch the height between **M**, **FT** and **CM**.\n3. Share a result to load the rankings. **My Score** shows your best and last throws."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **You can easily break your phone or hurt someone.** Stay outdoors, away from people, over something soft.\n- It attaches your location to scores you submit. You can say no when iOS asks."
+    }
+   ]
+  }
+ ]
+}

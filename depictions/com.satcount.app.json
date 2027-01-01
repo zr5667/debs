@@ -1,0 +1,40 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Shows how many GPS, GLONASS, Galileo and QZSS satellites your iPhone detects, and how many it's using for your position."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Open **SatCount** and allow location access.\n2. Hold the phone still under open sky. It needs at least 4 satellites for a position."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "If it says the tweak isn't loaded, re-run your jailbreak, check that tweaks are on, then reopen the app."
+    }
+   ]
+  }
+ ]
+}

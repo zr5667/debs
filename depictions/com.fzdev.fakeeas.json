@@ -1,0 +1,52 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Sets off a made-up emergency alert with your own text and sound."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Open **Fake EAS** and write the name, title and message.\n2. Choose a look: **Notify** (a real iOS notification), **Banner**, **Pop-up** or **Full**.\n3. Pick a sound (CAF, MP3, OGG, M4A or WAV), or keep the built-in buzzer.\n4. Choose what sets it off:\n   - a time, with the option to repeat every day\n   - a button combo of 3 to 8 volume presses, less than 1.5 seconds apart\n5. Tap **Test in 5 Seconds**, then go to the Home Screen or lock the phone.\n\n**Developer Mode** runs your own JavaScript each time the alert goes off."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "It only shows on the phone it's installed on. Keep the message obviously silly, so nobody panics or calls 911."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Note",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Real EAS and Fake EAS can't be installed together. Installing Real EAS replaces Fake EAS."
+    }
+   ]
+  }
+ ]
+}

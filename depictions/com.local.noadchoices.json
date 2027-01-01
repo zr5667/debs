@@ -1,0 +1,40 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Blocks ads in App Store games and apps, including the ones with the AdChoices icon. Covers Google AdMob, Meta, AppLovin MAX and ironSource."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Go to **Settings > NoAdChoices**.\n2. **Block ads** (on by default) stops banners and pop-up ads.\n3. **Block reward ads** (off by default) stops the videos behind \"watch an ad for tokens\" buttons. You won't get the reward while it's on. It also blocks all Unity Ads.\n4. Force-close your games and reopen them after changing a switch."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Ads from companies not listed here can still appear."
+    }
+   ]
+  }
+ ]
+}

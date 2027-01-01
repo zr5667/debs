@@ -1,0 +1,28 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "A Flappy Bird clone rebuilt for iOS 12. Original project by Brandon Plank and ThatcherDev, based on the game by Dong Nguyen."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Tap to flap and fly between the pipes. In the game's settings you can change the pipes, birds, physics, day and night, vibration and sounds. You can also save replays of your rounds."
+    }
+   ]
+  }
+ ]
+}

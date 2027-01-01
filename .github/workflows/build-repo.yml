@@ -35,8 +35,8 @@ jobs:
           cd _site
           rm -f Packages* Release*
 
-          dpkg-scanpackages --multiversion . /dev/null > Packages.tmp
-          sed 's#^Filename: \./#Filename: #' Packages.tmp > Packages
+          dpkg-scanpackages --multiversion --extra-override depictions/override . /dev/null > Packages.tmp
+          sed -e 's#^Filename: \./#Filename: #' -e 's#^Sileodepiction:#SileoDepiction:#' Packages.tmp > Packages
           rm Packages.tmp
           test -s Packages
           gzip -9nk Packages

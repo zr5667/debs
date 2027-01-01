@@ -1,0 +1,40 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "An unofficial parody of S.M.T.H. that measures how far your phone falls. Not made by or connected to Carrot Pop."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Enter a username. Don't use your real name.\n2. Pick a mode: by hand, from a building, or from a drone.\n3. When it says to, let go. Don't throw it: throws don't count.\n4. In the settings, choose whether to film drops, save graphs to Photos and share your scores."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- **A falling phone can kill someone.** Never drop it where anyone could be underneath, and never climb or lean over an edge for a score.\n- The phone may break. Drop it onto something soft.\n- If you share scores, your username, heights, dates and types of drop are public."
+    }
+   ]
+  }
+ ]
+}

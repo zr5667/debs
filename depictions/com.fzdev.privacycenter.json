@@ -1,0 +1,40 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Adds a privacy pill to Control Center, like newer iPhones. It shows which app recently used your location, camera, microphone, photos, contacts, calendars or reminders."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Respring, then reopen any apps that were already running.\n2. Open Control Center. The pill names the app that used your data in the last 15 minutes.\n3. Tap the pill for the full list. Use the tabs to filter by Location, Camera, Mic or Other.\n4. Tap **Clear**, then **Clear all?** to erase the history."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- It only records activity from after you installed it, and the log stays on your phone.\n- Apps that block tweaks may not appear, so an empty list isn't proof that nothing was used."
+    }
+   ]
+  }
+ ]
+}

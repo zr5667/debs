@@ -1,0 +1,40 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Lets you install older or newer versions of apps from the App Store. This is an unofficial fix of CokePokes' tweak: version lists now come from public databases, because the original servers no longer answer."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "How to use",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "1. Open the App Store and find the app.\n2. Press and hold its Get, Update or Open button, then choose the upgrade/downgrade option.\n3. Tap a version to install it. The list shows each version's date and whether it should run on your iOS.\n4. Hold a version or swipe left on it to add a note, such as \"Works\" or \"Not working\"."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Good to know",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- For more options, such as blocking updates, press and hold the **Account** button in the App Store.\n- If no versions are found, try **Manual Install**.\n- If downgrades fail, try a different download type in the options.\n- The original tweak says it logs download info for its version list, and that this can't be traced back to you."
+    }
+   ]
+  }
+ ]
+}
