@@ -19,7 +19,7 @@ Tweaks, apps and games for jailbroken iPhones. Most are made for **iOS 12** and 
 | [BootGIF](#bootgif) | Custom boot GIF, logo and sounds | iOS 12 |
 | [DashBridge](#dashbridge) | Opens iPhone apps on CarPlay | iOS 12 |
 | [MemEdit](#memedit) | Changes numbers in offline games | iOS 12 |
-| [Reboot Userspace Button](#reboot-userspace-button) | Restarts iOS from the power off screen | iOS 12 |
+| [Reboot Userspace Slider](#reboot-userspace-slider) | Restarts iOS from the power off screen | iOS 12 |
 | [AppStore++](#appstore) | Installs older versions of apps | iOS 11 and later |
 | [Real EAS](#real-eas) | Real AMBER Alerts and weather warnings | No iOS limit listed |
 | [Fake EAS Prank](#fake-eas-prank) | Made-up emergency alerts | No iOS limit listed |
@@ -123,19 +123,19 @@ Finds numbers in a game's memory, such as coins, lives or speed, and lets you ch
 - If nothing matches, tap **New Search** and try another number type.
 - Turn it off in **Settings > MemEdit**.
 
-### Reboot Userspace Button
+### Reboot Userspace Slider
 
-Adds a **Reboot Userspace** button under the power off slider. It restarts iOS without a full reboot, which can fix glitches and reload tweaks.
+Adds a **slide to reboot userspace** slider under the power off slider. It restarts iOS without a full reboot, which can fix glitches and reload tweaks.
 
 **How to use**
 1. Install it and respring.
 2. Hold the power button until the power off slider appears.
-3. Tap **Reboot Userspace**. It starts right away without asking, so save your work first.
+3. Save your work, then drag the lower slider all the way to the right. Let go early to cancel.
 
 **Good to know**
-- **Your jailbreak must support userspace reboot**, such as Chimera 1.6.2 or later. On others the phone may fully reboot, and you would have to jailbreak again.
-- If the button says **Failed** with a number, the restart didn't start. 79 means `launchctl` isn't installed.
-- There are no settings. To remove the button, uninstall the tweak.
+- **Made for the Amethyst jailbreak**, using its own userspace reboot command. It also supports Chimera 1.6.2 or later. On other jailbreaks the phone may fully reboot, and you would have to jailbreak again.
+- If the slider says **failed** with a number, the restart didn't start. 79 means no userspace reboot command was found.
+- There are no settings. To remove the slider, uninstall the tweak.
 
 ### AppStore++
 

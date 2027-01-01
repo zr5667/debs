@@ -8,7 +8,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Adds a **Reboot Userspace** button under the power off slider. It restarts iOS without a full reboot, which can fix glitches and reload tweaks."
+     "markdown": "Adds a **slide to reboot userspace** slider under the power off slider. It restarts iOS without a full reboot, which can fix glitches and reload tweaks."
     },
     {
      "class": "DepictionSeparatorView"
@@ -20,7 +20,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "1. Install it and respring.\n2. Hold the power button until the power off slider appears.\n3. Tap **Reboot Userspace**. It starts right away without asking, so save your work first."
+     "markdown": "1. Install it and respring.\n2. Hold the power button until the power off slider appears.\n3. Save your work, then drag the lower slider all the way to the right. Let go early to cancel."
     },
     {
      "class": "DepictionSeparatorView"
@@ -32,7 +32,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- **Your jailbreak must support userspace reboot**, such as Chimera 1.6.2 or later. On others the phone may fully reboot, and you would have to jailbreak again.\n- If the button says **Failed** with a number, the restart didn't start. 79 means `launchctl` isn't installed.\n- There are no settings. To remove the button, uninstall the tweak."
+     "markdown": "- **Made for the Amethyst jailbreak**, using its own userspace reboot command. It also supports Chimera 1.6.2 or later. On other jailbreaks the phone may fully reboot, and you would have to jailbreak again.\n- If the slider says **failed** with a number, the restart didn't start. 79 means no userspace reboot command was found.\n- There are no settings. To remove the slider, uninstall the tweak."
     }
    ]
   }
