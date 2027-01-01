@@ -13,7 +13,6 @@ Tweaks, apps and games for jailbroken iPhones. Most are made for **iOS 12** and 
 | Package | What it does | Works on |
 |---|---|---|
 | [NoAdChoices](#noadchoices) | Blocks ads in games and apps | iOS 12 |
-| [AdBlock DNS](#adblock-dns) | Blocks ads across the phone using DNS | iOS 12 |
 | [PrivacyCenter](#privacycenter) | Shows which apps used your data | iOS 12, A7 to A11 |
 | [BattInfo](#battinfo) | Charging speed and battery temperature | iOS 12 |
 | [SOSBars](#sosbars) | Signal bars with no SIM | iOS 12 |
@@ -43,22 +42,6 @@ Blocks ads in App Store games and apps, including the ones with the AdChoices ic
 4. Force-close your games and reopen them after changing a switch.
 
 **Good to know:** ads from companies not listed here can still appear.
-
-### AdBlock DNS
-
-*Experimental.* Sends the phone's DNS lookups through AdGuard's public DNS, which refuses to look up known ad servers. Works on Wi-Fi and cellular.
-
-**How to use**
-1. Install it. It starts by itself and runs in the background.
-2. To control it, open a terminal app, type `su` to become root, then use:
-   - `adblockdns status` to see whether it's working
-   - `adblockdns off` to turn it off
-   - `adblockdns on` to turn it back on
-
-**Good to know**
-- AdGuard handles your DNS lookups while it's on.
-- It steps aside when you use a VPN, when a Wi-Fi network has its own manual DNS setting, and on networks or carriers that need their own DNS.
-- If AdGuard doesn't answer, it goes back to the network's normal DNS.
 
 ### PrivacyCenter
 
