@@ -89,6 +89,7 @@ Plays your own GIF in place of the Apple logo when the system restarts while jai
 
 **Good to know**
 - The startup sound plays at the first unlock after a boot. Powering off waits up to 8 seconds for its sound.
+- The power off sound also plays when you use Reboot Userspace Slider 1.1.0. The reboot waits for it in the same way.
 - **Replace power-on logo** changes a system file, and is off by default. Wait 20 seconds after switching it before you power off. Uninstalling BootGIF puts Apple's logo back.
 - The very first Apple logo can't be changed.
 
