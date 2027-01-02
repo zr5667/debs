@@ -82,6 +82,7 @@ Plays your own GIF in place of the Apple logo when the system restarts while jai
 **How to use**
 1. With Filza, put your files in `/Library/BootGIF/`:
    - `boot.gif` for the boot screen
+   - `shutdown.gif` for the shutdown screen
    - `startup.mp3` and `shutdown.mp3` for the sounds
    - `bootlogo.png` for the power-on logo (optional; otherwise it uses a frame of your GIF)
 2. Go to **Settings > BootGIF** and choose what to turn on.
@@ -89,7 +90,7 @@ Plays your own GIF in place of the Apple logo when the system restarts while jai
 
 **Good to know**
 - The startup sound plays at the first unlock after a boot. Powering off waits up to 8 seconds for its sound.
-- The power off sound also plays when you use Reboot Userspace Slider 1.1.0. The reboot waits for it in the same way.
+- The shutdown GIF and power off sound play when you use Reboot Userspace Slider 1.1.0. The reboot waits for them, up to 8 seconds. A normal power off plays only the sound.
 - **Replace power-on logo** changes a system file, and is off by default. Wait 20 seconds after switching it before you power off. Uninstalling BootGIF puts Apple's logo back.
 - The very first Apple logo can't be changed.
 

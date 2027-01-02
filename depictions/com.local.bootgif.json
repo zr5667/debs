@@ -20,7 +20,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "1. With Filza, put your files in `/Library/BootGIF/`:\n   - `boot.gif` for the boot screen\n   - `startup.mp3` and `shutdown.mp3` for the sounds\n   - `bootlogo.png` for the power-on logo (optional; otherwise it uses a frame of your GIF)\n2. Go to **Settings > BootGIF** and choose what to turn on.\n3. Use the **Ringer switch** options to choose when sounds can play. They use the media volume."
+     "markdown": "1. With Filza, put your files in `/Library/BootGIF/`:\n   - `boot.gif` for the boot screen\n   - `shutdown.gif` for the shutdown screen\n   - `startup.mp3` and `shutdown.mp3` for the sounds\n   - `bootlogo.png` for the power-on logo (optional; otherwise it uses a frame of your GIF)\n2. Go to **Settings > BootGIF** and choose what to turn on.\n3. Use the **Ringer switch** options to choose when sounds can play. They use the media volume."
     },
     {
      "class": "DepictionSeparatorView"
@@ -32,7 +32,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- The startup sound plays at the first unlock after a boot. Powering off waits up to 8 seconds for its sound.\n- The power off sound also plays when you use Reboot Userspace Slider 1.1.0. The reboot waits for it in the same way.\n- **Replace power-on logo** changes a system file, and is off by default. Wait 20 seconds after switching it before you power off. Uninstalling BootGIF puts Apple's logo back.\n- The very first Apple logo can't be changed."
+     "markdown": "- The startup sound plays at the first unlock after a boot. Powering off waits up to 8 seconds for its sound.\n- The shutdown GIF and power off sound play when you use Reboot Userspace Slider 1.1.0. The reboot waits for them, up to 8 seconds. A normal power off plays only the sound.\n- **Replace power-on logo** changes a system file, and is off by default. Wait 20 seconds after switching it before you power off. Uninstalling BootGIF puts Apple's logo back.\n- The very first Apple logo can't be changed."
     }
    ]
   }
